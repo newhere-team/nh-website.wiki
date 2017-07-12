@@ -23,17 +23,10 @@ docker-compose up -d
 
 $con = ("" + (docker ps | sls laravel)).Substring(0,6)
 docker exec -it $con bash
-
-composer update --no-scripts
-composer install
-npm install -g gulp bower
-npm install && bower install --allow-root
-
-php artisan migrate --force
-gulp
 ```
+4. install required frameworks/libraries through the docker container
 
-required framework/libraries
+required frameworks/libraries
 ------
 regardless how you run the required software, you need to install project specific framework and library dependencies. package handler and task runner are available for this setup process. (see command-line help below)
 
@@ -43,15 +36,9 @@ build tools: composer, bower, gulp, npm
 ```shell
 composer update --no-scripts
 composer install
-```
-
-```shell
 npm install -g gulp bower
-npm install
-bower install
-```
+npm install && bower install --allow-root
 
-```shell
 php artisan migrate --force
 gulp
 ```
