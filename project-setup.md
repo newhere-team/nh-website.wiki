@@ -10,6 +10,25 @@ required software:
 * postgres database
 * node js
 
+docker installation
+------
+as an alternative to installing the required software and frameworks locally you can leverage a mounted docker container to install the project and run the server using the provided _docker-composer.yml_.
+
+```powershell
+docker-compose up -d
+
+$con = ("" + (docker ps | sls laravel)).Substring(0,6)
+docker exec -it $con bash
+
+composer update --no-scripts
+composer install
+npm install -g gulp bower
+npm install && bower install --allow-root
+
+php artisan migrate --force
+gulp
+```
+
 required framework/libraries
 ------
 regardless how you run the required software, you need to install project specific framework and library dependencies. package handler and task runner are available for this setup process. (see command-line help below)
@@ -39,25 +58,6 @@ php artisan migrate --force
 vendor/bin/phpunit
 ```
 * docker image: laraedit/laraedit
-
-docker installation
-------
-as an alternative to installing the required software and frameworks locally you can leverage a mounted docker container to install the project and run the server using the provided _docker-composer.yml_.
-
-```powershell
-docker-compose up -d
-
-$con = ("" + (docker ps | sls laravel)).Substring(0,6)
-docker exec -it $con bash
-
-composer update --no-scripts
-composer install
-npm install -g gulp bower
-npm install && bower install --allow-root
-
-php artisan migrate --force
-gulp
-```
 
 Troubleshooting
 ======
