@@ -41,7 +41,6 @@ build tools: composer, bower, gulp, npm
 composer update --no-scripts
 composer install
 ```
-* docker image: composer/composer
 
 ### frontend
 ```shell
@@ -49,15 +48,12 @@ npm install -g gulp bower
 npm install
 bower install
 ```
-* docker image: digitallyseamless/nodejs-bower-grunt
 
 ### publishing
 ```shell
 gulp
 php artisan migrate --force
-vendor/bin/phpunit
 ```
-* docker image: laraedit/laraedit
 
 Troubleshooting
 ======
