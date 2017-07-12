@@ -1,0 +1,55 @@
+this web project is developed using **php/laravel** with a **postgres database** for the backend and **angular js (1)** for the frontend. package and build management used are composer for the backend and bower for the frontend as well as gulp/elixir for asset management. composer requires a working php environment. bower and gulp require nodejs with npm.
+
+Installation
+======
+the laravel backend framework provides a vagrant box ([Homestead](https://laravel.com/docs/master/homestead)) that provides the required software for this project. software frameworks and libraries must installed regardless. 
+
+required software:
+* web server (e.g. Nginx)
+* php 5+ interpreter
+* postgres database
+* node js
+
+required framework/libraries
+------
+regardless how you run the required software, you need to install project specific framework and library dependencies. package handler and task runner are available for this setup process. (see command-line help below or [docker-snippet]($1667151)
+
+important frameworks/libraries: Laravel, Angular JS, Angular JS Material, Leaflet JS  
+build tools: composer, bower, gulp, npm
+
+### backend
+```shell
+composer update --no-scripts
+composer install
+```
+* docker image: composer/composer
+
+### frontend
+```shell
+npm install -g gulp bower
+npm install
+bower install
+```
+* docker image: digitallyseamless/nodejs-bower-grunt
+
+### publishing
+```shell
+gulp
+php artisan migrate --force
+vendor/bin/phpunit
+```
+* docker image: laraedit/laraedit
+
+Troubleshooting
+======
+* `An error occurred while removing the VCS metadata: Could not delete [...].git/ [...]`    
+    file might be locked (e.g. tortoise git cache process); composer installation is still successful
+
+* `production.ERROR: RuntimeException: Unable to boot ApiServiceProvider, configure an API domain or prefix. in /var/www/html/[...]/DingoServiceProvider.php`    
+change config/api.php: 'prefix' => env('API_PREFIX', 'api')
+
+* `production.ERROR: RuntimeException: No supported encrypter found. The cipher and / or key length are invalid. in /var/www/html/[...]/EncryptionServiceProvider.php`  
+    change config/app.php: set/provide a valid 'key' (via environment variables)
+
+* `notify-send must be installed on the system.`  
+    npm install gulp-notify
