@@ -40,6 +40,14 @@ vendor/bin/phpunit
 ```
 * docker image: laraedit/laraedit
 
+Run Server
+======
+in order to run the project you need to start both the web server as well as the postgres database. You can use the Laravel Homestead Vagrant Box for this, work locally or start the provided docker-composer file. (in the repository directory)
+
+```shell
+docker-compose up -d
+```
+
 Troubleshooting
 ======
 * `An error occurred while removing the VCS metadata: Could not delete [...].git/ [...]`    
