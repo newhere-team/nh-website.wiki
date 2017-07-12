@@ -12,7 +12,7 @@ required software:
 
 required framework/libraries
 ------
-regardless how you run the required software, you need to install project specific framework and library dependencies. package handler and task runner are available for this setup process. (see command-line help below or [docker-snippet]($1667151)
+regardless how you run the required software, you need to install project specific framework and library dependencies. package handler and task runner are available for this setup process. (see command-line help below)
 
 important frameworks/libraries: Laravel, Angular JS, Angular JS Material, Leaflet JS  
 build tools: composer, bower, gulp, npm
