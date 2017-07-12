@@ -12,7 +12,11 @@ required software:
 
 docker installation
 ------
-as an alternative to installing the required software and frameworks locally you can leverage a mounted docker container to install the project and run the server using the provided _docker-composer.yml_.
+as an alternative to installing the required software and frameworks locally you can leverage a mounted docker container to install the project and run the server using the provided _docker-composer.yml_ and _.env.sample_. this process also starts the server.
+
+1. rename the _.env.sample_ file to _.env_
+2. replace arguments enclosed in brackets ([Github Access Token](https://github.com/settings/tokens/new))
+3. execute the following powershell commands
 
 ```powershell
 docker-compose up -d
