@@ -75,3 +75,7 @@ Troubleshooting
 
 * `notify-send must be installed on the system.`  
     - npm install gulp-notify; the gulp process should have been successful regardless of this error
+
+* `possibly unhandled rejection: {"data":{"message":"SQLSTATE[42P01]: Undefined table: 7 ERROR:  relation \"languages\" does not exist [...]`  
+    - server started without database migration  
+         execute php artisan migrate --force
