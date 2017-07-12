@@ -61,7 +61,7 @@ gulp
 
 Troubleshooting
 ======
-* `Whoops, looks like something went wrong.`
+* `Whoops, looks like something went wrong.`  
     change config/app.php: 'debug' => env('APP_DEBUG', true)
 
 * `An error occurred while removing the VCS metadata: Could not delete [...].git/ [...]`    
