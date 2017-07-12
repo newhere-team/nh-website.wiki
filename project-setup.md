@@ -62,16 +62,16 @@ gulp
 Troubleshooting
 ======
 * `Whoops, looks like something went wrong.`  
-    change/add 'APP_DEBUG' in .env file to 'true'
+    - change/add 'APP_DEBUG' in .env file to 'true' 
 
 * `An error occurred while removing the VCS metadata: Could not delete [...].git/ [...]`    
-    file might be locked (e.g. tortoise git cache process); composer installation is still successful
+    - file might be locked (e.g. tortoise git cache process); composer installation is still successful
 
 * `production.ERROR: RuntimeException: Unable to boot ApiServiceProvider, configure an API domain or prefix. in /var/www/html/[...]/DingoServiceProvider.php`    
-    change/add 'API_PREFIX' in .env file to 'api'
+    - change/add 'API_PREFIX' in .env file to 'api'
 
 * `production.ERROR: RuntimeException: No supported encrypter found. The cipher and / or key length are invalid. in /var/www/html/[...]/EncryptionServiceProvider.php`  
-    change/add 'APP_KEY' in .env file to a random, 32 character string
+    - change/add 'APP_KEY' in .env file to a random, 32 character string (and restart server)
 
 * `notify-send must be installed on the system.`  
-    npm install gulp-notify
+    - npm install gulp-notify; the gulp process should have been successful regardless of this error
