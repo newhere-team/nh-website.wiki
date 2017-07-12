@@ -40,23 +40,20 @@ regardless how you run the required software, you need to install project specif
 important frameworks/libraries: Laravel, Angular JS, Angular JS Material, Leaflet JS  
 build tools: composer, bower, gulp, npm
 
-### backend
 ```shell
 composer update --no-scripts
 composer install
 ```
 
-### frontend
 ```shell
 npm install -g gulp bower
 npm install
 bower install
 ```
 
-### publishing
 ```shell
-gulp
 php artisan migrate --force
+gulp
 ```
 
 Troubleshooting
