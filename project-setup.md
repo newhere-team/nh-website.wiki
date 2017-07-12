@@ -40,16 +40,30 @@ vendor/bin/phpunit
 ```
 * docker image: laraedit/laraedit
 
-Run Server
-======
-in order to run the project you need to start both the web server as well as the postgres database. You can use the Laravel Homestead Vagrant Box for this, work locally or start the provided docker-composer file. (in the repository directory)
+docker installation
+------
+as an alternative to installing the required software and frameworks locally you can leverage a mounted docker container to install the project and run the server using the provided _docker-composer.yml_.
 
-```shell
+```powershell
 docker-compose up -d
+
+$con = ("" + (docker ps | sls laravel)).Substring(0,6)
+docker exec -it $con bash
+
+composer update --no-scripts
+composer install
+npm install -g gulp bower
+npm install && bower install --allow-root
+
+php artisan migrate --force
+gulp
 ```
 
 Troubleshooting
 ======
+* `Whoops, looks like something went wrong.`
+    change config/app.php: 'debug' => env('APP_DEBUG', true)
+
 * `An error occurred while removing the VCS metadata: Could not delete [...].git/ [...]`    
     file might be locked (e.g. tortoise git cache process); composer installation is still successful
 
