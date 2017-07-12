@@ -16,7 +16,7 @@ as an alternative to installing the required software and frameworks locally you
 
 1. rename the _.env.sample_ file to _.env_
 2. replace arguments enclosed in brackets ([Github Access Token](https://github.com/settings/tokens/new))
-3. execute the following powershell commands
+3. execute the following powershell commands in the project directory
 
 ```powershell
 docker-compose up -d
