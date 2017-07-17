@@ -28,7 +28,7 @@ docker exec -it $con bash
 
 required frameworks/libraries
 ------
-regardless how you run the required software, you need to install project specific framework and library dependencies. package handler and task runner are available for this setup process. (see command-line help below)
+regardless how you run the required software, you need to install project specific framework and library dependencies. package handler and task runner are available for this setup process.
 
 important frameworks/libraries: Laravel, Angular JS, Angular JS Material, Leaflet JS  
 build tools: composer, bower, gulp, npm
@@ -44,7 +44,7 @@ php artisan db:seed --force
 gulp
 ```
 
-Debugging
+Running and Debugging
 ======
 javascript, css and assets are transformed by the provided build scripts. gulp must build the project for changes to have effect. sourcemaps are generated when possible.
 
@@ -72,9 +72,7 @@ backend: postgres
 default port can be inspected in the docker-compose.yml file.  
 TODO
 
-frondend: javascript/css
-------
-source maps for javascript and css are build with gulp and include 3rd party libraries. they can be found next to the transformed public javascript/css files. javascript files will be minified and merged together. css is generated via _less_. default port can be inspected in the docker-compose.yml file.
+___
 
 Troubleshooting
 ======
@@ -95,4 +93,7 @@ Troubleshooting
 
 * `possibly unhandled rejection: {"data":{"message":"SQLSTATE[42P01]: Undefined table: 7 ERROR:  relation \"languages\" does not exist [...]`  
     - server started without database migration  
-         execute php artisan migrate --force
+         execute in docker container: php artisan migrate --force
+
+* ` SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint [...]`  
+    - execute in docker container: php artisan migrate:refresh --seed
