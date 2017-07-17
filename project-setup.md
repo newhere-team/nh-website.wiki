@@ -46,7 +46,7 @@ gulp
 
 Running and Debugging
 ======
-javascript, css and assets are transformed by the provided build scripts. gulp must build the project for changes to have effect. sourcemaps are generated when possible.
+javascript, css and assets are transformed by the provided build scripts. gulp must build the project for changes to have effect.
 
 project structure:
 * angular - frontend javascript, newhere specific
@@ -60,10 +60,8 @@ backend: php
 ------
 the provided dockerfile will install and configure xdebug to the php container when built. you need to set both host and idekey in your _.env_ file for xdebug. default values can be inspected in the provided dockerfile. default xdebug port is 9000.
 
->>>
-PHP_XDEBUG_ENABLED=1  
-XDEBUG_CONFIG="idekey=PHPSTORM remote_host=192.168.1.100"
->>>
+* PHP_XDEBUG_ENABLED=1  
+* XDEBUG_CONFIG="idekey=PHPSTORM remote_host=192.168.1.100"
 
 _remote_host_ is the network address of your local machine you want to debug on. _idekey_ is a sessionkey sent through the browser to the server for xdebug to do its magic. there are many ways to set this up, including browser plugins. [learn more here](https://xdebug.org/docs/remote). 
 
