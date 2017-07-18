@@ -46,7 +46,7 @@ gulp
 
 Running and Debugging
 ======
-javascript, css and assets are transformed by the provided build scripts. gulp must build the project for changes to have effect.
+javascript, css and assets are transformed by the provided build scripts. gulp must build the project for changes to have effect. default ports for various services can be inspected in the docker-compose.yml file.  
 
 project structure:
 * angular - frontend javascript, newhere specific
@@ -64,11 +64,6 @@ the provided dockerfile will install and configure xdebug to the php container w
 * XDEBUG_CONFIG="idekey=PHPSTORM remote_host=192.168.1.100"
 
 _remote_host_ is the network address of your local machine you want to debug on. _idekey_ is a sessionkey sent through the browser to the server for xdebug to do its magic. there are many ways to set this up, including browser plugins. [learn more here](https://xdebug.org/docs/remote). 
-
-backend: postgres
-------
-default port can be inspected in the docker-compose.yml file.  
-TODO
 
 ___
 
