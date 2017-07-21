@@ -2,7 +2,7 @@ This web project is developed using **php/laravel** with a **postgres database**
 
 Installation
 ======
-The laravel backend framework provides a vagrant box ([Homestead](https://laravel.com/docs/master/homestead)) that provides the required software for this project. Software frameworks and libraries must installed regardless. 
+The laravel backend framework provides a vagrant box ([Homestead](https://laravel.com/docs/master/homestead)) that provides the required software for this project. Software frameworks and libraries must be installed regardless. 
 
 required software:
 * web server (e.g. Nginx)
