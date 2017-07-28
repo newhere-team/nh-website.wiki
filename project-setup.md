@@ -54,7 +54,9 @@ project structure:
 * config - backend php, laravel framework, startup related
 * database - backend postgres, newhere specific
 * storage - containing server logs, cache, etc.
-* public - webserver root directory
+* public - webserver root directory 
+
+> using provided docker image: mapping is from local project folder to `/var/www/laravel`
 
 backend: php
 ------
@@ -90,3 +92,6 @@ Troubleshooting
 
 * ` SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint [...]`  
     - execute in docker container: php artisan migrate:refresh --seed
+
+* `ide is waiting for xdebug connection using docker/ xdebug host is wrong using docker`  
+    - you may need to add a space after the opening quote and before the closing quote in your *.env file. xdebug properties are correctly set but the first and last character of the XDEBUG_CONFIG property value of your *.env file is parsed as part of the value as well. however it did not work without quotes. adding spaces works around this issue.
