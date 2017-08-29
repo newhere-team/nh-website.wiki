@@ -1,17 +1,5 @@
 This page is better understood as a beginner's reference for working on this project rather than a tutorial or technical description of the project. It will cover basic principles working with angular or laravel and how they apply to this project.
 
-Feature Domains
-===
-Features in this context are Cms/End-User facing functionalities serving a common purpose. These are modules, libraries, systems, services, etc. across Front- and Backend. Sometimes it might just be a concept represented as data.
-
-### Offers
-Data of real-life services related to the projects topic/goal such as their geographical address, opening hours, description, etc. but also "hidden" data regarding possible `filter` criteria such as "barrier-free" or required Age-Range. This data is created via Cms and the list of offers largely populated by external users.
-
-### Filter and Filter-Selector  
-Filter exclude `offers` from the requested list of offers. Offers meeting the filter criteria are kept, while all others are excluded. A single filter is concerned with a single criteria such as Age-Range. Multiple filter can be active at once. The End-User facing component controlling what filters to apply is called `filter-selector`.
-
-> careful: There is another kind of filter in this project that takes a string and processes it. 
-
 Entry Points
 ===
 Important project directories and files excluding build and setup related. Files are only listed by their name and not full path.
