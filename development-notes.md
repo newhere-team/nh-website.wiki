@@ -28,3 +28,4 @@ Backend
 Further Reading
 ===
 * [Understanding-Scopes](https://github.com/angular/angular.js/wiki/Understanding-Scopes) - AngularJS
+* [RESTAngular](https://github.com/mgonto/restangular#quick-configuration-for-lazy-readers) - AngularJS
