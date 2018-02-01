@@ -6,7 +6,8 @@ Important project directories and files excluding build and setup related. Files
 * `./angular` - everything frontend, angular   
     * `/app` - more new here specific controller/views  
     * `index.*.js` - configure angular modules, services, components, etc.  
-    * `routes.run.js` - switch between 'CMS' and 'front' view
+    * `[cms|main].module.js` - library dependencies for the cms or main
+    * `[cms|main].routes.js` - url to view switches for cms or main
 
 * `./app` - everything backend logic, laravel 
 * `./config` - backend configuration (largely set by *.env file properties)
@@ -17,6 +18,7 @@ Frontend uses AngularJS (1). Important modules are:
 * `angular-material` for responsive web/mobile UI 
 * `angular-ui-router` for switching between 'CMS' and 'front' view
 * `leaflet` for displaying openstreetmap data 
+* `restangular` for http requests
 
 Angular follows the MVC design pattern. `Controller` provide the `View` with data and react to events and state changes such as user interaction. The `Model` may be managed by a `Service` or by the Controller itself. Controllers are bound to a View whereas Services are not. A Controller-View bundle is a `component`.  
 
@@ -24,6 +26,7 @@ Services and Controllers can leverage the automatic `dependency injection` Angul
 
 Backend
 ===
+* `laravel-translatable` for responsive web/mobile UI 
 
 Further Reading
 ===
